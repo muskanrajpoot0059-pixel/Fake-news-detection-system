@@ -5,10 +5,12 @@ import pandas as pd
 import re
 import string
 
+
+import joblib
+
 LR = pickle.load(open("LR.pkl", "rb"))
 DT = pickle.load(open("DT.pkl", "rb"))
-
-RFC = pickle.load(open("RFC.pkl", "rb"))
+RFC = joblib.load("RFC.pkl")
 vectrorization = pickle.load(open("vectorizer.pkl", "rb"))
 
 
